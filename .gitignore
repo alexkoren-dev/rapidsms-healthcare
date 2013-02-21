@@ -11,3 +11,5 @@
 *.swp
 docs/_build/*
 dist/*
+config.bat
+node_modules
